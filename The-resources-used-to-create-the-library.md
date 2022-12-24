@@ -1,6 +1,12 @@
 # Resources
 The resources listed here are all the links we read and used as inspiration to create the ScreenManager project.
 
+# Cpp
+
+## Library
+
+- https://learn.microsoft.com/en-us/cpp/build/walkthrough-creating-and-using-a-static-library-cpp?view=msvc-170
+
 # ScreenManager
 
 ## Escape sequences
